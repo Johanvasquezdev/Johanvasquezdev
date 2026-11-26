@@ -14,7 +14,7 @@ I'm a software engineering student at ITLA and a full-stack developer in the Dom
 * **[Artemis Banking](https://github.com/Johanvasquezdev/ArtemisBankingPro):** A .NET 9 banking application built with Onion Architecture, CQRS, and Azure Functions.
 * **AegisSpace:** A multi-cloud change observatory concept for tracking infrastructure events, detecting Terraform drift, and comparing AI agents.
 * **Ossandra:** An operational intelligence platform connecting CRM, POS, and inventory with observability, security, analytics, and AI.
-* **PyroGravity (Flame in Freefall):** A NASA Space Apps Challenge 2026 team prototype for exploring and comparing microgravity combustion experiments. I'm building its evidence-backed AI analysis component.
+* **[PyroGravity](https://github.com/fredcastillo/Pyrogravity):** A NASA Space Apps Challenge 2026 team prototype for exploring and comparing microgravity combustion experiments. I'm building its evidence-backed AI analysis component.
 
 ## Tech stack
 
